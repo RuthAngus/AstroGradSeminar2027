@@ -5,3 +5,5 @@ pandas
 emcee
 corner
 astroquery
+harv
+astropy
