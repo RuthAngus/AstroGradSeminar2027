@@ -9,6 +9,6 @@ The first cell of each notebook installs any packages Colab doesn't ship with. T
 
 ## Gaia DR4 module
 
-| Class | Notebook | Topic |
-| --- | --- | --- |
-| 1 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RuthAngus/AstroGradSeminar2027/blob/main/gaia/class1_astrometric_orbits.ipynb) [`class1_astrometric_orbits.ipynb`](gaia/class1_astrometric_orbits.ipynb) | Weighing a planet with Gaia astrometry: the astrometric signal, along-scan data, orbit fitting with Thiele-Innes constants, posterior sampling and true masses |
+| Class | Lecture notes | Notebook | Topic |
+| --- | --- | --- | --- |
+| 1 | [Notes](gaia/class1_lecture_notes.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RuthAngus/AstroGradSeminar2027/blob/main/gaia/class1_astrometric_orbits.ipynb) [`class1_astrometric_orbits.ipynb`](gaia/class1_astrometric_orbits.ipynb) | Weighing a planet with Gaia astrometry: the astrometric signal, along-scan data, orbit fitting with Thiele-Innes constants, posterior sampling and true masses |
